@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mudanya Balık Evi — İskele Yanında Günlük Taze Balık</title>
+  <meta
+    name="description"
+    content="Mudanya iskelesinin hemen yanında, 40 kişilik sahil restoranı. Her sabah tutulan taze balıklar, 18 kişilik deniz terası ve 22 kişilik sıcak salonuyla online rezervasyon."
+  />
+
+  <!-- Google Fonts: Abril Fatface, Cinzel & Montserrat (Türkçe karakter destekli) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Cinzel:wght@400;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Üst Bilgi Şeridi -->
+  <div class="top-bar">
+    <div class="container top-bar__inner">
+      <span>Mudanya İskelesi Yanı, Mudanya/Bursa</span>
+      <span class="top-bar__dot" aria-hidden="true">•</span>
+      <span>Teras: 18 Kişi · Salon: 22 Kişi</span>
+      <span class="top-bar__dot" aria-hidden="true">•</span>
+      <span>Her gün 10:00 – 23:00</span>
+    </div>
+  </div>
+
+  <!-- Navigasyon -->
+  <header class="site-header" id="ust">
+    <div class="container header__inner">
+      <a href="#ust" class="brand" aria-label="Mudanya Balık Evi Ana Sayfa">
+        <span class="brand__mark">
+          <img src="images/logo.png" alt="Mudanya Balık Evi Logosu" class="brand__logo" />
+        </span>
+        <span class="brand__text">
+          <strong>Mudanya Balık Evi</strong>
+          <small>İskele Yanı · Balık Evi &amp; Restaurant</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Ana menü">
+        <a href="#bugunun-tezgahi">Bugünün Tezgâhı</a>
+        <a href="#diger-menu">Menü</a>
+        <a href="#mekan-galeri">Teras &amp; Salon</a>
+        <a href="#hikayemiz">Hakkımızda</a>
+        <a href="#iletisim">İletişim</a>
+        <a href="#rezervasyon" class="btn btn--primary btn--sm">Rezervasyon Yap</a>
+      </nav>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-label="Menüyü aç/kapat"
+        aria-expanded="false"
+        aria-controls="mainNav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Bölümü -->
+    <section class="hero" aria-label="Giriş">
+      <div class="hero__media">
+        <img
+          src="images/arkaplan.jpg"
+          alt="Mudanya Balık Evi gün batımında deniz manzaralı terası ve balık sofrası"
+          class="hero__img"
+        />
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="container hero__content">
+        <div class="hero__badge">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Sabah İskeleden Çıkan Günlük Tezgâh
+        </div>
+        <h1 class="hero__title">
+          Denizin kıyısında,<br />
+          <em>günün taze balığı</em>
+        </h1>
+        <p class="hero__lead">
+          Mudanya sahilinde, terasta ya da salonda, ailenizle veya sevdiğinizle
+          deniz manzarası eşliğinde taze balığın tadını çıkarın.
+        </p>
+
+        <div class="hero__actions">
+          <a href="#rezervasyon" class="btn btn--primary btn--lg">Rezervasyon Yap</a>
+          <a href="#bugunun-tezgahi" class="btn btn--glass btn--lg">Bugünün Tezgâhını Gör</a>
+        </div>
+
+        <div class="hero__stats" aria-label="Restoran kapasitesi">
+          <div class="stat-pill">
+            <strong>18 Kişi</strong>
+            <span>Deniz Kenarı Teras</span>
+          </div>
+          <div class="stat-pill">
+            <strong>22 Kişi</strong>
+            <span>Sıcak İç Salon</span>
+          </div>
+          <div class="stat-pill">
+            <strong>%100</strong>
+            <span>Mevsimlik &amp; Günlük Av</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================== -->
+    <!-- BUGÜNÜN TEZGÂHI BÖLÜMÜ                                                 -->
+    <!-- NOT: Sahip her gün menüyü kolayca güncelleyebilsin diye                -->
+    <!-- yemek kartları aşağıda ayrı ve işaretli bir blokta tutulmaktadır.       -->
+    <!-- ====================================================================== -->
+    <section class="section catch-section" id="bugunun-tezgahi">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <span class="eyebrow">Günlük &amp; Mevsimlik Menü</span>
+            <h2 class="section-title">Bugünün Tezgâhı</h2>
+            <p class="section-subtitle">
+              Sabah Mudanya balıkçılarından seçilen taze ürünlerle hazırlanır.
+              <strong>Fiyatlar porsiyon başınadır.</strong>
+            </p>
+          </div>
+
+          <div class="catch-meta">
+            <div class="catch-date-card">
+              <span class="catch-date-card__label">Tezgâh Güncellemesi</span>
+              <strong id="todayDateDisplay">Bugün Sabah · 08:30</strong>
+              <small id="catchCountDisplay">5 taze lezzet şu an tezgâhta</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kategori Filtreleri (HTML kartlarındaki data-category değerine göre otomatik çalışır) -->
+        <div class="filter-bar" role="tablist" aria-label="Menü kategorileri">
+          <button class="filter-btn is-active" type="button" data-filter="hepsi" role="tab" aria-selected="true">
+            Tümü
+          </button>
+          <button class="filter-btn" type="button" data-filter="balik" role="tab" aria-selected="false">
+            Taze Balıklar
+          </button>
+          <button class="filter-btn" type="button" data-filter="deniz-mahsulu" role="tab" aria-selected="false">
+            Ara Sıcak &amp; Midye
+          </button>
+          <button class="filter-btn" type="button" data-filter="salata" role="tab" aria-selected="false">
+            Salata
+          </button>
+        </div>
+
+        <!-- ================================================================== -->
+        <!-- >>>>> BUGÜNÜN TEZGÂHI BAŞLANGIÇ (3 FARKLI GÜNLÜK MENÜ)             -->
+        <!-- Sistem her gün tarihe göre 3 menü arasında otomatik geçiş yapar.   -->
+        <!-- İstenirse yukarıdaki menü butonlarıyla duruma göre anlık değişir.  -->
+        <!-- data-category değerleri: "balik", "deniz-mahsulu", "salata"        -->
+        <!-- ================================================================== -->
+        <div id="dailyCatchContainer">
+
+          <!-- ==================== 1. MENÜ: İSKELE KLASİKLERİ ==================== -->
+          <div class="catch-grid" data-menu-group="menu-1" data-menu-title="1. Menü · İskele Klasikleri">
+
+            <!-- Kart 1: Hamsi Tava -->
+            <article class="catch-card" data-category="balik">
+              <div class="catch-card__media">
+                <img src="images/gunluk-taze-balik.png" alt="Çıtır Hamsi Tava" loading="lazy" />
+                <span class="catch-card__tag">Günün Taze Avı</span>
+              </div>
+              <div class="catch-card__body">
+                <div class="catch-card__top">
+                  <h3 class="catch-card__title">Hamsi Tava</h3>
+                  <span class="catch-card__price">250 TL</span>
+                </div>
+                <p class="catch-card__desc">
+                  İnce mısır unuyla çıtır çıtır kızartılmış taze hamsi; yanında taze limon ve maydanoz ile.
+                </p>
+                <div class="catch-card__footer">
+                  <span class="catch-card__note">Porsiyon · Sıcak servis</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Kart 2: Levrek Izgara -->
+            <article class="catch-card" data-category="balik">
+              <div class="catch-card__media">
+                <img src="images/levrek-izgara.jpg" alt="Kömür Ateşinde Levrek Izgara" loading="lazy" />
+                <span class="catch-card__tag catch-card__tag--accent">Şefin Önerisi</span>
+              </div>
+              <div class="catch-card__body">
+                <div class="catch-card__top">
+                  <h3 class="catch-card__title">Levrek Izgara</h3>
+                  <span class="catch-card__price">520 TL</span>
+                </div>
+                <p class="catch-card__desc">
+                  Meşe kömüründe ağır ağır pişmiş bütün levrek; taze roka, ızgara limon ve Mudanya zeytinyağı ile.
+                </p>
+                <div class="catch-card__footer">
+                  <span class="catch-card__note">Porsiyon · Kömür ızgara</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Kart 3: Mezgit Fileto Tava -->
+            <article class="catch-card" data-category="balik">
+              <div class="catch-card__media">
+                <img src="images/kalamar.jpg" alt="Çıtır Mezgit Fileto Tava" loading="lazy" />
+                <span class="catch-card__tag">Günlük Fileto</span>
+              </div>
+              <div class="catch-card__body">
+                <div class="catch-card__top">
+                  <h3 class="catch-card__title">Mezgit Fileto Tava</h3>
+                  <span class="catch-card__price">250 TL</span>
+                </div>
+                <p class="catch-card__desc">
+                  Kılçıksız özenle ayıklanmış taze mezgit filetoları, altın sarısı çıtır kızartma ve limon eşliğinde.
+                </p>
+                <div class="catch-card__footer">
+                  <span class="catch-card__note">Porsiyon · Sıcak servis</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Kart 4: Mudanya Usulü Midye Dolma -->
+            <article class="catch-card" data-category="deniz-mahsulu">
+              <div class="catch-card__media">
+                <img src="images/midye-dolma.jpg" alt="Mudanya Usulü Midye Dolma" loading="lazy" />
+                <span class="catch-card__tag">Ev Yapımı</span>
+              </div>
+              <div class="catch-card__body">
+                <div class="catch-card__top">
+                  <h3 class="catch-card__title">Mudanya Usulü Midye Dolma <small>(10 adet)</small></h3>
+                  <span class="catch-card__price">200 TL</span>
+                </div>
+                <p class="catch-card__desc">
+                  Kuş üzümü, çam fıstığı ve baharatlı iç pilavla her gün taze doldurulan 10’lu özel porsiyon, bol limonla.
+                </p>
+                <div class="catch-card__footer">
+                  <span class="catch-card__note">10 adet · Günlük üretim</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Kart 5: Mevsim Salatası -->
+            <article class="catch-card" data-category="salata">
+              <div class="catch-card__media">
+                <img src="images/mevsim-salatasi.jpg" alt="Taze Mevsim Salatası" loading="lazy" />
+                <span class="catch-card__tag catch-card__tag--olive">Bahçeden Taze</span>
+              </div>
+              <div class="catch-card__body">
+                <div class="catch-card__top">
+                  <h3 class="catch-card__title">Mevsim Salatası</h3>
+                  <span class="catch-card__price">150 TL</span>
+                </div>
+                <p class="catch-card__desc">
+                  Kıtır yeşillikler, mor lahana, havuç ve tarla domatesi; soğuk sıkım Mudanya zeytinyağı ve nar ekşisi ile.
+                </p>
+                <div class="catch-card__footer">
+                  <span class="catch-card__note">Porsiyon · Taze doğranmış</span>
+                </div>
+              </div>
+            </article>
+
+          </div>
+
+          <!-- ==================== 2. MENÜ: MARMARA IZGARA SEÇKİSİ ==================== -->
+          <div class="catch-grid" data-menu-group="menu-2" data-menu-title="2. Menü · Marmara Izgara Seçkisi" hidden>
+
+            <!-- Kart 1: Lüfer Izgara -->
+            <article class="catch-card" data-category="balik">
+              <div class="catch-card__media">
+                <img src="images/lufer-izgara.jpg" alt="Kömür Ateşinde Lüfer Izgara" loading="lazy" />
+                <span class="catch-card__tag catch-card__tag--accent">Boğaz &amp; Marmara</span>
+              </div>
+              <div class="catch-card__body">
+                <div class="catch-card__top">
+                  <h3 class="catch-card__title">Lüfer Izgara</h3>
+                  <span class="catch-card__price">600 TL</span>
+                </div>
+                <p class="catch-card__desc">
+                  Mevsimin en lezzetli yağlı Marmara lüferi, meşe kömüründe ağır ağır pişirilip roka ve limonla sunulur.
+                </p>
+                <div class="catch-card__footer">
+                  <span class="catch-card__note">Porsiyon · Kömür ızgara</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Kart 2: Çipura Izgara -->
+            <article class="catch-card" data-category="balik">
+              <div class="catch-card__media">
+                <img src="images/levrek-izgara.jpg" alt="Taze Çipura Izgara" loading="lazy" />
+                <span class="catch-card__tag">Günün Taze Avı</span>
+              </div>
+              <div class="catch-card__body">
+                <div class="catch-card__top">
+                  <h3 class="catch-card__title">Çipura Izgara</h3>
+                  <span class="catch-card__price">550 TL</span>
+                </div>
+                <p class="catch-card__desc">
+                  Dışı çıtır içi sulu pişmiş bütün çipura; közlenmiş limon, kırmızı soğan ve zeytinyağı eşliğinde.
+                </p>
+                <div class="catch-card__footer">
+                  <span class="catch-card__note">Porsiyon · Kömür ızgara</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Kart 3: Barbunya Tava -->
+            <article class="catch-card" data-category="balik">
+              <div class="catch-card__media">
+                <img src="images/barbunya-tava.jpg" alt="Çıtır Barbunya Tava" loading="lazy" />
+                <span class="catch-card__tag">Özel Av</span>
+              </div>
+              <div class="catch-card__body">
+                <div class="catch-card__top">
+                  <h3 class="catch-card__title">Barbunya Tava</h3>
+                  <span class="catch-card__price">500 TL</span>
+                </div>
+                <p class="catch-card__desc">
+                  Taptaze kırmızı barbunyalar hafif unlanarak çıtır çıtır kızartılır; bol limon ve maydanozla servis edilir.
+                </p>
+                <div class="catch-card__footer">
+                  <span class="catch-card__note">Porsiyon · Sıcak servis</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Kart 4: Mudanya Usulü Midye Dolma -->
+            <article class="catch-card" data-category="deniz-mahsulu">
+              <div class="catch-card__media">
+                <img src="images/midye-dolma.jpg" alt="Mudanya Usulü Midye Dolma" loading="lazy" />
+                <span class="catch-card__tag">Ev Yapımı</span>
+              </div>
+              <div class="catch-card__body">
+                <div class="catch-card__top">
+                  <h3 class="catch-card__title">Mudanya Usulü Midye Dolma <small>(10 adet)</small></h3>
+                  <span class="catch-card__price">200 TL</span>
+                </div>
+                <p class="catch-card__desc">
+                  Kuş üzümü, çam fıstığı ve baharatlı iç pilavla her gün taze doldurulan 10’lu özel porsiyon, bol limonla.
+                </p>
+                <div class="catch-card__footer">
+                  <span class="catch-card__note">10 adet · Günlük üretim</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Kart 5: Roka Salatası -->
+            <article class="catch-card" data-category="salata">
+              <div class="catch-card__media">
+                <img src="images/mevsim-salatasi.jpg" alt="Taze Roka Salatası" loading="lazy" />
+                <span class="catch-card__tag catch-card__tag--olive">Bahçeden Taze</span>
+              </div>
+              <div class="catch-card__body">
+                <div class="catch-card__top">
+                  <h3 class="catch-card__title">Roka Salatası</h3>
+                  <span class="catch-card__price">170 TL</span>
+                </div>
+                <p class="catch-card__desc">
+                  İri yapraklı taze roka, çeri domates, ince dilim kırmızı soğan ve soğuk sıkım Mudanya zeytinyağı.
+                </p>
+                <div class="catch-card__footer">
+                  <span class="catch-card__note">Porsiyon · Taze doğranmış</span>
+                </div>
+              </div>
+            </article>
+
+          </div>
+
+          <!-- ==================== 3. MENÜ: SABAH AVI TAVA & BUĞULAMA ==================== -->
+          <div class="catch-grid" data-menu-group="menu-3" data-menu-title="3. Menü · Sabah Avı Tava &amp; Buğulama" hidden>
+
+            <!-- Kart 1: Palamut Tava -->
+            <article class="catch-card" data-category="balik">
+              <div class="catch-card__media">
+                <img src="images/palamut-tava.jpg" alt="Altın Sarısı Palamut Tava" loading="lazy" />
+                <span class="catch-card__tag catch-card__tag--accent">Günün Yıldızı</span>
+              </div>
+              <div class="catch-card__body">
+                <div class="catch-card__top">
+                  <h3 class="catch-card__title">Palamut Tava</h3>
+                  <span class="catch-card__price">350 TL</span>
+                </div>
+                <p class="catch-card__desc">
+                  Kalın takoz dilimlenmiş taze palamut, mısır ununda çıtır kızartma; sumaklı soğan ve limon ile.
+                </p>
+                <div class="catch-card__footer">
+                  <span class="catch-card__note">Porsiyon · Sıcak servis</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Kart 2: İstavrit Tava -->
+            <article class="catch-card" data-category="balik">
+              <div class="catch-card__media">
+                <img src="images/hamsi-tava.jpg" alt="Çıtır İstavrit Tava" loading="lazy" />
+                <span class="catch-card__tag">Sabah Avı</span>
+              </div>
+              <div class="catch-card__body">
+                <div class="catch-card__top">
+                  <h3 class="catch-card__title">İstavrit Tava</h3>
+                  <span class="catch-card__price">250 TL</span>
+                </div>
+                <p class="catch-card__desc">
+                  Sabah ağlarından çıkan ince istavritler çıtır çıtır kızartılıp taze limon dilimleriyle sunulur.
+                </p>
+                <div class="catch-card__footer">
+                  <span class="catch-card__note">Porsiyon · Sıcak servis</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Kart 3: Tekir Tava -->
+            <article class="catch-card" data-category="balik">
+              <div class="catch-card__media">
+                <img src="images/barbunya-tava.jpg" alt="Taze Tekir Tava" loading="lazy" />
+                <span class="catch-card__tag">Seçkin Lezzet</span>
+              </div>
+              <div class="catch-card__body">
+                <div class="catch-card__top">
+                  <h3 class="catch-card__title">Tekir Tava</h3>
+                  <span class="catch-card__price">450 TL</span>
+                </div>
+                <p class="catch-card__desc">
+                  Marmara’nın en sevilen dip balıklarından taze tekir, altın renginde kızartılarak sıcak servis edilir.
+                </p>
+                <div class="catch-card__footer">
+                  <span class="catch-card__note">Porsiyon · Sıcak servis</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Kart 4: İskorpit Buğulama -->
+            <article class="catch-card" data-category="deniz-mahsulu">
+              <div class="catch-card__media">
+                <img src="images/zengin-mezeler.png" alt="Zeytinyağlı İskorpit Buğulama" loading="lazy" />
+                <span class="catch-card__tag">Şefin Tenceresi</span>
+              </div>
+              <div class="catch-card__body">
+                <div class="catch-card__top">
+                  <h3 class="catch-card__title">İskorpit Buğulama</h3>
+                  <span class="catch-card__price">500 TL</span>
+                </div>
+                <p class="catch-card__desc">
+                  Tereyağı, defne yaprağı, limon ve sebzelerle ağır ateşte kendi suyunda pişen lokum gibi iskorpit.
+                </p>
+                <div class="catch-card__footer">
+                  <span class="catch-card__note">Porsiyon · Güveçte servis</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Kart 5: Çoban Salatası -->
+            <article class="catch-card" data-category="salata">
+              <div class="catch-card__media">
+                <img src="images/mevsim-salatasi.jpg" alt="Taze Çoban Salatası" loading="lazy" />
+                <span class="catch-card__tag catch-card__tag--olive">Bahçeden Taze</span>
+              </div>
+              <div class="catch-card__body">
+                <div class="catch-card__top">
+                  <h3 class="catch-card__title">Çoban Salatası</h3>
+                  <span class="catch-card__price">150 TL</span>
+                </div>
+                <p class="catch-card__desc">
+                  Tarla domatesi, salatalık, yeşil biber, kırmızı soğan ve bol maydanoz; sızma zeytinyağı ve limonla.
+                </p>
+                <div class="catch-card__footer">
+                  <span class="catch-card__note">Porsiyon · Taze doğranmış</span>
+                </div>
+              </div>
+            </article>
+
+          </div>
+
+        </div>
+        <!-- ================================================================== -->
+        <!-- <<<<< BUGÜNÜN TEZGÂHI BİTİŞ                                        -->
+        <!-- ================================================================== -->
+
+        <div class="catch-notice">
+          <p>
+            <strong>Fiyatlar porsiyon başınadır.</strong> Balık çeşitlerimiz deniz durumuna göre gün içinde değişebilir;
+            menümüzdeki mezeler, salatalar, çorbalar, tatlılar ve içecekler her gün aynı tazelikle sunulur.
+          </p>
+        </div>
+
+        <!-- Sabit Menü (Mezeler, Salatalar, Çorba & Tatlı, Yan Ürünler, İçecekler) -->
+        <div class="fixed-menu" id="diger-menu">
+          <div class="fixed-menu__head">
+            <div>
+              <span class="eyebrow">Her Gün Soframızda</span>
+              <h3 class="fixed-menu__title">Mezeler, Salatalar &amp; Diğer Lezzetler</h3>
+            </div>
+            <div class="menu-tabs" role="tablist" aria-label="Sabit menü kategorileri">
+              <button type="button" class="menu-tab is-active" data-menu-tab="mezeler" role="tab" aria-selected="true">Mezeler</button>
+              <button type="button" class="menu-tab" data-menu-tab="salatalar" role="tab" aria-selected="false">Salatalar</button>
+              <button type="button" class="menu-tab" data-menu-tab="corba-tatli" role="tab" aria-selected="false">Çorba &amp; Tatlı</button>
+              <button type="button" class="menu-tab" data-menu-tab="yan-urunler" role="tab" aria-selected="false">Yan Ürünler</button>
+              <button type="button" class="menu-tab" data-menu-tab="icecekler" role="tab" aria-selected="false">İçecekler</button>
+            </div>
+          </div>
+
+          <div class="menu-panels">
+            <!-- Mezeler -->
+            <div class="menu-panel is-active" data-menu-panel="mezeler">
+              <ul class="menu-list">
+                <li><span>Deniz Börülcesi</span><strong>220 TL</strong></li>
+                <li><span>Atom</span><strong>190 TL</strong></li>
+                <li><span>Patlıcan Salatası</span><strong>190 TL</strong></li>
+                <li><span>Haydari</span><strong>180 TL</strong></li>
+                <li><span>Şakşuka</span><strong>180 TL</strong></li>
+                <li><span>Tarator</span><strong>180 TL</strong></li>
+                <li><span>Acılı Ezme</span><strong>170 TL</strong></li>
+                <li><span>Turşu</span><strong>100 TL</strong></li>
+              </ul>
+            </div>
+
+            <!-- Salatalar -->
+            <div class="menu-panel" data-menu-panel="salatalar" hidden>
+              <ul class="menu-list">
+                <li><span>Roka Salatası</span><strong>170 TL</strong></li>
+                <li><span>Mevsim Salatası</span><strong>150 TL</strong></li>
+                <li><span>Çoban Salatası</span><strong>150 TL</strong></li>
+                <li><span>Kaşık Salatası</span><strong>150 TL</strong></li>
+              </ul>
+            </div>
+
+            <!-- Çorba & Tatlı -->
+            <div class="menu-panel" data-menu-panel="corba-tatli" hidden>
+              <ul class="menu-list">
+                <li><span>Balık Çorbası</span><strong>220 TL</strong></li>
+                <li><span>Mercimek Çorbası</span><strong>120 TL</strong></li>
+                <li><span>Sütlaç</span><strong>130 TL</strong></li>
+                <li><span>İrmik Helvası</span><strong>120 TL</strong></li>
+                <li><span>Süt Helvası</span><strong>100 TL</strong></li>
+              </ul>
+            </div>
+
+            <!-- Yan Ürünler -->
+            <div class="menu-panel" data-menu-panel="yan-urunler" hidden>
+              <ul class="menu-list">
+                <li><span>Patates Kızartması</span><strong>150 TL</strong></li>
+                <li><span>Soğan Halkası</span><strong>140 TL</strong></li>
+                <li><span>Pilav</span><strong>100 TL</strong></li>
+                <li><span>Roka-Soğan</span><strong>80 TL</strong></li>
+                <li><span>Mısır Ekmeği</span><strong>60 TL</strong></li>
+              </ul>
+            </div>
+
+            <!-- İçecekler -->
+            <div class="menu-panel" data-menu-panel="icecekler" hidden>
+              <ul class="menu-list">
+                <li><span>Limonata</span><strong>100 TL</strong></li>
+                <li><span>Kola</span><strong>90 TL</strong></li>
+                <li><span>Fanta</span><strong>90 TL</strong></li>
+                <li><span>Sprite</span><strong>90 TL</strong></li>
+                <li><span>Meyve Suyu</span><strong>80 TL</strong></li>
+                <li><span>Şalgam</span><strong>70 TL</strong></li>
+                <li><span>Ayran</span><strong>60 TL</strong></li>
+                <li><span>Soda</span><strong>40 TL</strong></li>
+                <li><span>Çay</span><strong>30 TL</strong></li>
+                <li><span>Su</span><strong>25 TL</strong></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Teras, Salon ve Galeri Bölümü -->
+    <section class="section gallery-section" id="mekan-galeri">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">40 Kişilik Samimi Atmosfer</span>
+          <h2 class="section-title">İki Farklı Köşe, Tek Bir Deniz Manzarası</h2>
+          <p class="section-subtitle">
+            Yaz akşamları serin Marmara meltemi için terasımızı, daha sakin ve sıcak bir akşam yemeği
+            için deniz gören salonumuzu seçebilirsiniz.
+          </p>
+        </div>
+
+        <div class="spaces-grid">
+          <article class="space-card">
+            <div class="space-card__media">
+              <img
+                src="images/hero-terrace.jpg"
+                alt="18 kişilik deniz kenarı teras"
+                loading="lazy"
+                data-lightbox-title="Deniz Kenarı Teras (18 Kişi) — Gün batımında iskele manzarası"
+              />
+              <span class="space-card__cap">18 Kişilik Kapasite</span>
+            </div>
+            <div class="space-card__body">
+              <h3>Teras</h3>
+              <p>
+                İskelenin hemen dibinde, dalga sesleri eşliğinde açık hava masaları.
+                Özellikle hafta sonu gün batımı saatlerinde hızla dolduğu için önceden ayırtmanızı öneririz.
+              </p>
+              <button
+                type="button"
+                class="btn btn--outline btn--sm select-area-shortcut"
+                data-area="Teras"
+              >
+                Terasta Masa Seç
+              </button>
+            </div>
+          </article>
+
+          <article class="space-card">
+            <div class="space-card__media">
+              <img
+                src="images/salon-interior.jpg"
+                alt="22 kişilik aydınlık ve sıcak iç salon"
+                loading="lazy"
+                data-lightbox-title="İç Salon (22 Kişi) — Deniz gören geniş pencereler ve sıcak ahşap doku"
+              />
+              <span class="space-card__cap">22 Kişilik Kapasite</span>
+            </div>
+            <div class="space-card__body">
+              <h3>Salon</h3>
+              <p>
+                Geniş pencerelerden Marmara’yı izleyen, ahşap tavanlı ferah iç mekânımız.
+                Aile yemekleri, rüzgârlı akşamlar ve dört mevsim keyifli sofralar için ideal.
+              </p>
+              <button
+                type="button"
+                class="btn btn--outline btn--sm select-area-shortcut"
+                data-area="Salon"
+              >
+                Salonda Masa Seç
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- İştah Açan Sofra & Mekân Galerisi -->
+        <div class="photo-strip" aria-label="Sofra ve mekân fotoğrafları">
+          <button class="photo-strip__item" type="button" data-lightbox-src="images/gunluk-taze-balik.png" data-lightbox-title="Günlük Taze Balık — Sabah avından çıtır hamsi tava">
+            <img src="images/gunluk-taze-balik.png" alt="Günlük Taze Balık" loading="lazy" />
+            <span>Günlük Taze Balık</span>
+          </button>
+          <button class="photo-strip__item" type="button" data-lightbox-src="images/zengin-mezeler.png" data-lightbox-title="Zengin Mezeler — Günlük hazırlanan soğuk mezeler">
+            <img src="images/zengin-mezeler.png" alt="Zengin Mezeler" loading="lazy" />
+            <span>Zengin Mezeler</span>
+          </button>
+          <button class="photo-strip__item" type="button" data-lightbox-src="images/deniz-manzarasi.jpg" data-lightbox-title="Deniz Manzaralı — Mudanya sahili ve gün batımı">
+            <img src="images/deniz-manzarasi.jpg" alt="Deniz Manzaralı" loading="lazy" />
+            <span>Deniz Manzaralı</span>
+          </button>
+          <button class="photo-strip__item" type="button" data-lightbox-src="images/otopark-vale.png" data-lightbox-title="Otopark & Vale — Misafirlerimize özel sahil otoparkı">
+            <img src="images/otopark-vale.png" alt="Mudanya Balık Evi Otopark ve Vale" loading="lazy" />
+            <span>Otopark &amp; Vale</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================== -->
+    <!-- REZERVASYON BÖLÜMÜ (OLMAZSA OLMAZ)                                     -->
+    <!-- ====================================================================== -->
+    <section class="section reservation-section" id="rezervasyon">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Hızlı &amp; Düzenli Masa Ayırma</span>
+          <h2 class="section-title">Rezervasyon Yapın</h2>
+          <p class="section-subtitle">
+            Yaz akşamları ve hafta sonları 40 kişilik salonumuz hızla doluyor.
+            Telefon trafiğine takılmadan tarih, saat, kişi sayısı ve oturma alanınızı aşağıdan seçin.
+          </p>
+        </div>
+
+        <div class="reservation-layout">
+          <!-- Sol: Rezervasyon Formu -->
+          <form class="res-form" id="reservationForm" novalidate>
+            <!-- 1. Teras mı Salon mu? -->
+            <div class="form-group">
+              <label class="form-label">1. Oturma Alanı Seçin</label>
+              <div class="area-picker" role="radiogroup" aria-label="Oturma alanı">
+                <label class="area-option">
+                  <input type="radio" name="area" value="Teras" checked />
+                  <span class="area-option__card">
+                    <span class="area-option__title">Teras (Deniz Kenarı)</span>
+                    <span class="area-option__meta">18 kişilik · Açık hava &amp; gün batımı</span>
+                  </span>
+                </label>
+
+                <label class="area-option">
+                  <input type="radio" name="area" value="Salon" />
+                  <span class="area-option__card">
+                    <span class="area-option__title">Salon (İç Mekân)</span>
+                    <span class="area-option__meta">22 kişilik · Deniz manzaralı &amp; ferah</span>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <!-- 2. Tarih ve Kişi Sayısı -->
+            <div class="form-row">
+              <div class="form-group">
+                <div class="label-with-pills">
+                  <label class="form-label" for="resDate">2. Tarih</label>
+                  <div class="quick-date-pills">
+                    <button type="button" class="quick-date-btn" id="pickTodayBtn">Bugün</button>
+                    <button type="button" class="quick-date-btn" id="pickTomorrowBtn">Yarın</button>
+                  </div>
+                </div>
+                <input type="date" id="resDate" name="date" class="form-input" required />
+                <span class="form-error" id="dateError"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="resGuests">3. Kişi Sayısı</label>
+                <div class="guest-stepper">
+                  <button type="button" class="stepper-btn" id="guestMinus" aria-label="Kişi sayısını azalt">−</button>
+                  <input
+                    type="number"
+                    id="resGuests"
+                    name="guests"
+                    value="2"
+                    min="1"
+                    max="12"
+                    readonly
+                    aria-live="polite"
+                  />
+                  <span class="guest-stepper__unit">kişi</span>
+                  <button type="button" class="stepper-btn" id="guestPlus" aria-label="Kişi sayısını artır">+</button>
+                </div>
+                <small class="form-hint" id="guestHint">12+ kişilik gruplar için telefonla bilgi veriniz.</small>
+              </div>
+            </div>
+
+            <!-- 3. Saat Seçimi -->
+            <div class="form-group">
+              <label class="form-label">4. Saat Seçin</label>
+              <div class="time-slots" id="timeSlots" role="radiogroup" aria-label="Rezervasyon saati">
+                <button type="button" class="time-slot" data-time="13:00">13:00</button>
+                <button type="button" class="time-slot" data-time="14:30">14:30</button>
+                <button type="button" class="time-slot" data-time="17:30">17:30</button>
+                <button type="button" class="time-slot is-selected" data-time="19:00">19:00</button>
+                <button type="button" class="time-slot" data-time="20:00">20:00</button>
+                <button type="button" class="time-slot" data-time="21:00">21:00</button>
+                <button type="button" class="time-slot" data-time="22:00">22:00</button>
+              </div>
+              <input type="hidden" id="resTime" name="time" value="19:00" />
+              <span class="form-error" id="timeError"></span>
+            </div>
+
+            <!-- 4. İletişim Bilgileri -->
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="resName">Ad Soyad</label>
+                <input
+                  type="text"
+                  id="resName"
+                  name="name"
+                  class="form-input"
+                  required
+                />
+                <span class="form-error" id="nameError"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="resPhone">Telefon</label>
+                <input
+                  type="tel"
+                  id="resPhone"
+                  name="phone"
+                  class="form-input"
+                  required
+                />
+                <span class="form-error" id="phoneError"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="resNote">Özel Not (İsteğe bağlı)</label>
+              <textarea
+                id="resNote"
+                name="note"
+                class="form-input form-textarea"
+                rows="2"
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--lg btn--full">
+              Rezervasyonu Onayla
+            </button>
+          </form>
+
+          <!-- Sağ: Canlı Özet & Onay Alanı -->
+          <aside class="res-sidebar">
+            <div class="summary-card" id="liveSummaryCard">
+              <span class="summary-card__eyebrow">Seçiminizin Özeti</span>
+              <h3 class="summary-card__title">Mudanya Balık Evi</h3>
+
+              <dl class="summary-list">
+                <div>
+                  <dt>Alan</dt>
+                  <dd id="sumArea">Teras (Deniz Kenarı)</dd>
+                </div>
+                <div>
+                  <dt>Tarih</dt>
+                  <dd id="sumDate">—</dd>
+                </div>
+                <div>
+                  <dt>Saat</dt>
+                  <dd id="sumTime">19:00</dd>
+                </div>
+                <div>
+                  <dt>Kişi Sayısı</dt>
+                  <dd id="sumGuests">2 kişi</dd>
+                </div>
+              </dl>
+
+              <div class="capacity-meter">
+                <div class="capacity-meter__row">
+                  <span>Teras kapasitesi</span>
+                  <strong>18 kişi</strong>
+                </div>
+                <div class="capacity-meter__row">
+                  <span>Salon kapasitesi</span>
+                  <strong>22 kişi</strong>
+                </div>
+                <p class="capacity-meter__note">
+                  Rezervasyonlar 15 dakika opsiyonludur. Gecikme durumunda aramanız yeterlidir.
+                </p>
+              </div>
+            </div>
+
+            <!-- ================================================================== -->
+            <!-- >>>>> YARININ TEZGÂHI BAŞLANGIÇ (YARINA REZERVASYONDA GÖRÜNÜR)     -->
+            <!-- Yarın için beklenen balıkları buradan kolayca güncelleyebilirsiniz. -->
+            <!-- ================================================================== -->
+            <div class="tomorrow-menu-card" id="tomorrowMenuCard" hidden aria-live="polite">
+              <span class="tomorrow-menu-card__badge" id="tomorrowMenuBadge">Yarının Tezgâhı</span>
+              <h3 class="tomorrow-menu-card__title" id="tomorrowMenuTitle">Yarın Beklenen Taze Balıklar</h3>
+              <p class="tomorrow-menu-card__date" id="tomorrowMenuDate"></p>
+
+              <ul class="tomorrow-menu-list" id="tomorrowMenuList">
+                <li><span>Lüfer Izgara</span><strong>600 TL</strong></li>
+                <li><span>Çipura Izgara</span><strong>550 TL</strong></li>
+                <li><span>Barbunya Tava</span><strong>500 TL</strong></li>
+                <li><span>İstavrit Tava</span><strong>250 TL</strong></li>
+                <li><span>Mudanya Usulü Midye Dolma (10 adet)</span><strong>200 TL</strong></li>
+              </ul>
+
+              <p class="tomorrow-menu-card__note">
+                Fiyatlar porsiyon başınadır. Deniz şartlarına göre küçük değişiklikler olabilir;
+                mezeler, salatalar, tatlılar ve içecekler her gün aynıdır.
+              </p>
+            </div>
+            <!-- ================================================================== -->
+            <!-- <<<<< YARININ TEZGÂHI BİTİŞ                                        -->
+            <!-- ================================================================== -->
+
+            <!-- Başarılı Rezervasyon Onay Kartı (Submit sonrası açılır) -->
+            <div class="confirmation-card" id="confirmationCard" hidden aria-live="polite">
+              <div class="confirmation-card__badge">✓ Rezervasyonunuz Alındı</div>
+              <h3 id="confirmGuestName">Hoş geldiniz!</h3>
+              <p class="confirmation-card__code">
+                Rezervasyon Kodu: <strong id="confirmCode">MBE-0000</strong>
+              </p>
+              <div class="confirmation-card__details" id="confirmDetails"></div>
+              <button type="button" class="btn btn--outline btn--sm btn--full" id="newReservationBtn">
+                Yeni Rezervasyon Oluştur
+              </button>
+            </div>
+
+            <!-- Kullanıcının Mevcut Kayıtlı Rezervasyonları -->
+            <div class="saved-res-box" id="savedResBox" hidden>
+              <h4>Kayıtlı Rezervasyonlarınız</h4>
+              <ul class="saved-res-list" id="savedResList"></ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hakkımızda -->
+    <section class="section story-section" id="hikayemiz">
+      <div class="container story-grid">
+        <div class="story-content">
+          <span class="eyebrow">Hakkımızda</span>
+          <h2 class="section-title">İskelenin Yanında, Deniz Manzaralı Sıcak Bir Sofra</h2>
+          <p>
+            Mudanya iskelesinin hemen yanındaki restoranımızda, her gün tezgâha gelen taze balığımızı
+            deniz manzarası eşliğinde terasta ya da ferah salonumuzda sevdiklerinizle keyifli vakit
+            geçirerek yiyebileceğiniz bir ortam hazırladık.
+          </p>
+          <p>
+            18 kişilik deniz kenarı terasımız ve 22 kişilik ferah salonumuzla toplam 40 kişilik
+            samimi kapasitemizde, hafta sonu Bursa’dan gelen ailelere, çiftlere ve Mudanya
+            misafirlerimize her gün taze balık ve zengin mezeler sunuyoruz.
+          </p>
+
+          <div class="story-highlights">
+            <div>
+              <strong>Sabah Avı</strong>
+              <span>Her gün tezgâha gelen taze Marmara balıkları.</span>
+            </div>
+            <div>
+              <strong>40 Kişilik Özen</strong>
+              <span>18 kişilik teras ve 22 kişilik ferah salon.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-visual">
+          <img src="images/deniz-manzarasi.jpg" alt="Mudanya iskelesi gün batımı deniz manzarası" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- İletişim & Ulaşım -->
+    <section class="section contact-section" id="iletisim">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-top">
+            <div>
+              <span class="eyebrow">Bize Ulaşın</span>
+              <h2 class="section-title">Mudanya İskelesi’nin Hemen Yanındayız</h2>
+              <p class="section-subtitle">
+                BUDO iskelesinden indiğinizde sahil boyunca 2 dakikalık yürüyüşle, Bursa merkezden ise
+                araçla yaklaşık 30 dakikada sofranızdasınız. Misafirlerimize özel otopark ve vale hizmetimiz mevcuttur.
+              </p>
+            </div>
+            <button
+              type="button"
+              class="contact-parking-thumb"
+              data-lightbox-src="images/otopark-vale.png"
+              data-lightbox-title="Mudanya Balık Evi — Misafirlerimize Özel Otopark & Vale"
+            >
+              <img src="images/otopark-vale.png" alt="Mudanya Balık Evi Otopark" loading="lazy" />
+              <span>Özel Otopark &amp; Vale</span>
+            </button>
+          </div>
+
+          <div class="contact-grid contact-grid--4">
+            <div class="contact-item">
+              <span class="contact-item__label">Adres</span>
+              <strong>Mudanya İskelesi yanı, Mudanya/Bursa</strong>
+            </div>
+            <div class="contact-item">
+              <span class="contact-item__label">Çalışma Saatleri</span>
+              <strong>Her gün: 10:00 – 23:00</strong>
+            </div>
+            <div class="contact-item">
+              <span class="contact-item__label">Telefon</span>
+              <a href="tel:+905555555555"><strong>0 (555) 555 55 55</strong></a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-item__label">E-mail</span>
+              <a href="mailto:info@mudanyabalikevi.com"><strong>info@mudanyabalikevi.com</strong></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Alt Bilgi -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <p>© <span id="footerYear">2026</span> Mudanya Balık Evi. Tüm hakları saklıdır.</p>
+      <div class="footer__links">
+        <a href="#bugunun-tezgahi">Bugünün Tezgâhı</a>
+        <a href="#rezervasyon">Rezervasyon</a>
+        <a href="#iletisim">İletişim</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fotoğraf Büyütme (Lightbox) -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Fotoğraf önizleme">
+    <button class="lightbox__close" id="lightboxClose" type="button" aria-label="Kapat">×</button>
+    <figure class="lightbox__figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
